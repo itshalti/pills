@@ -14,6 +14,8 @@ noctalia msg plugins source add pills git https://github.com/itshalti/pills
 noctalia msg plugins enable halti/pill-tracker
 ```
 
+Если `enable` пишет, что плагин не найден, значит noctalia ещё не скачала источник: перезапусти noctalia (или перелогинься) и повтори `enable`.
+
 Затем: Настройки → Bar → добавить виджет **Pill Tracker**.
 
 Обновление:
