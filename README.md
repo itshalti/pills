@@ -1,32 +1,33 @@
 # pills
 
-Плагин-трекер таблеток для [Noctalia](https://noctalia.dev) (v5, plugin API 43+).
+A pill tracker plugin for [Noctalia](https://noctalia.dev) (v5, plugin API 43+).
 
 <img src="assets/screenshot.png" alt="Pill Tracker panel" width="300">
 
-- Кружок в баре: **красный**, пока сегодня не отмечен приём, **зелёный** после «Выпил». Сброс в 00:00.
-- Окно по клику: список таблеток, кнопка «+ Новая таблетка» (название, доза, единица).
-- Ползунок «Другая доза через день»: две дозы, чередуются строго через день (40 / 60 мг…), без сбоев на стыке месяцев. Кнопка ⇄ меняет, какая доза сегодня.
-- Напоминания (шестерёнка в окне): время начала и интервал повтора — уведомления идут, пока не нажмёшь «Выпил».
+- Bar dot: **red** until today's pills are marked taken, **green** after "I took my pills". Resets at midnight.
+- Panel on click: list of pills and a "+ New pill" button (name, dose, unit).
+- "Different dose every other day" toggle: two doses that alternate strictly day by day (40 / 60 mg…), with no glitches at month boundaries. The ⇄ button swaps which dose is today's.
+- Reminders (gear icon in the panel): start time and repeat interval — notifications keep coming until you press "I took my pills".
+- English and Russian UI.
 
-## Установка
+## Installation
 
 ```bash
 noctalia msg plugins source add pills git https://github.com/itshalti/pills
 noctalia msg plugins enable halti/pill-tracker
 ```
 
-Если `enable` пишет, что плагин не найден, значит noctalia ещё не скачала источник: перезапусти noctalia (или перелогинься) и повтори `enable`.
+If `enable` says the plugin is not found, Noctalia hasn't fetched the source yet: restart Noctalia (or log out and back in) and run `enable` again.
 
-Затем: Настройки → Bar → добавить виджет **Pill Tracker**.
+Then: Settings → Bar → add the **Pill Tracker** widget.
 
-Обновление:
+Updating:
 
 ```bash
 noctalia msg plugins update pills
 ```
 
-### Локально (для разработки)
+### Local (for development)
 
 ```bash
 git clone https://github.com/itshalti/pills ~/noctalia-plugins
@@ -34,9 +35,9 @@ noctalia msg plugins source add local path ~/noctalia-plugins
 noctalia msg plugins enable halti/pill-tracker
 ```
 
-Данные (таблетки, отметка, настройки напоминаний) хранятся в
+Data (pills, taken flag, reminder settings) is stored in
 `~/.local/state/noctalia/plugins/data/halti/pill-tracker/data.json`.
 
-## Лицензия
+## License
 
 MIT
