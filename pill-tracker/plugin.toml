@@ -1,0 +1,29 @@
+# Pill Tracker: bar dot that is red until you mark today's pills taken, green after.
+# Each pill can alternate between two doses day by day (A, B, A, B...).
+
+id          = "halti/pill-tracker"
+name        = "Pill Tracker"
+version     = "1.0.0"
+plugin_api  = 43
+author      = "halti"
+license     = "MIT"
+icon        = "pill"
+description = "Daily pill tracker with alternating doses and repeating reminders."
+tags        = ["bar", "panel", "service", "health", "reminder"]
+
+[[service]]
+id = "service"
+entry = "service.luau"
+
+[[widget]]
+id = "bar"
+entry = "bar.luau"
+
+[[panel]]
+id = "panel"
+entry = "panel.luau"
+width = 380
+height = 480
+placement = "attached"
+position = "auto"
+open_near_click = true

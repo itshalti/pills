@@ -1,0 +1,39 @@
+{
+  "title": "Pills",
+  "notifications": {
+    "remind": "Time to take your pills: {list}"
+  },
+  "panel": {
+    "alternate": "Different dose every other day",
+    "dose": "Dose",
+    "dose_a": "Dose A",
+    "dose_b": "Dose B",
+    "empty": "No pills yet.",
+    "name": "Name",
+    "remove": "Remove",
+    "swap": "Swap today's dose",
+    "take": "I took my pills",
+    "today": "Today: {dose} {unit}",
+    "unit": "Unit",
+    "untake": "Undo",
+    "create": "Create",
+    "new_pill": "New pill",
+    "fill_all": "Fill in the name and dose(s).",
+    "doses_alt": "Alternating: {a} / {b} {unit}",
+    "settings": "Reminder settings",
+    "cancel": "Cancel"
+  },
+  "settings": {
+    "enabled": "Reminders",
+    "time": "Start time (HH:MM)",
+    "every": "Repeat every (min)",
+    "hint": "Reminders repeat until you press \"I took my pills\". Interval 5-240 min.",
+    "save": "Save",
+    "invalid": "Time must be HH:MM, interval 5-240 minutes."
+  },
+  "tooltip": {
+    "empty": "No pills set",
+    "not_taken": "Not taken today",
+    "taken": "Taken today"
+  }
+}

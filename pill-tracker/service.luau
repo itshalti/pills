@@ -1,0 +1,225 @@
+--!nonstrict
+-- Pill Tracker service: owns the pill list and "taken today" flag, persists them,
+-- publishes pill.state and sends repeating reminders. Bar and panel only read
+-- pill.state and send commands through noctalia.state.set("pill.cmd", ...).
+
+noctalia.setUpdateInterval(30000)
+
+local DEFAULT_REMIND = { enabled = true, hour = 9, minute = 0, every = 30 }
+local data = { pills = {}, takenDate = "", nextId = 1, remind = table.clone(DEFAULT_REMIND) }
+local lastRemindAt = 0
+
+-- ── dates ────────────────────────────────────────────────────────────────
+
+local function today(): string
+  return os.date("%Y-%m-%d")
+end
+
+-- Whole-day number for a YYYY-MM-DD string; noon avoids DST edges.
+local function dayNumber(s: string): number?
+  local y, m, d = string.match(s or "", "^(%d+)-(%d+)-(%d+)$")
+  if y == nil then
+    return nil
+  end
+  local t = os.time({ year = tonumber(y), month = tonumber(m), day = tonumber(d), hour = 12 })
+  return math.floor(t / 86400)
+end
+
+local function shiftDate(s: string, days: number): string
+  local n = dayNumber(s) or dayNumber(today())
+  return os.date("%Y-%m-%d", (n + days) * 86400 + 43200)
+end
+
+-- Dose due on `date`: alternating pills take dose on anchor-parity days, doseB on the others.
+local function doseFor(pill, date: string): string
+  if not pill.alt then
+    return pill.dose or ""
+  end
+  local a, t = dayNumber(pill.anchor), dayNumber(date)
+  if a == nil or t == nil then
+    return pill.dose or ""
+  end
+  return if (t - a) % 2 == 0 then (pill.dose or "") else (pill.doseB or "")
+end
+
+-- Self-check: alternation runs straight across month ends and is not shifted by skipped days.
+do
+  local p = { alt = true, dose = "40", doseB = "60", anchor = "2026-01-30" }
+  assert(doseFor(p, "2026-01-30") == "40")
+  assert(doseFor(p, "2026-01-31") == "60")
+  assert(doseFor(p, "2026-02-01") == "40")
+  assert(doseFor(p, "2026-02-02") == "60")
+  assert(doseFor(p, "2026-01-29") == "60")
+  assert(doseFor({ alt = false, dose = "5" }, "2026-02-02") == "5")
+  assert(shiftDate("2026-12-31", 1) == "2027-01-01")
+end
+
+-- ── persistence ──────────────────────────────────────────────────────────
+
+local function dataPath()
+  local dir = noctalia.pluginDataDir()
+  return if dir ~= nil then dir .. "/data.json" else nil
+end
+
+local function save()
+  local path = dataPath()
+  local encoded = noctalia.json.encode(data)
+  if path ~= nil and encoded ~= nil then
+    noctalia.writeFile(path, encoded)
+  end
+end
+
+local function load()
+  local path = dataPath()
+  local raw = path and noctalia.readFile(path)
+  local decoded = raw and noctalia.json.decode(raw)
+  if type(decoded) ~= "table" then
+    return
+  end
+  if type(decoded.pills) == "table" then
+    data.pills = decoded.pills
+  end
+  data.takenDate = type(decoded.takenDate) == "string" and decoded.takenDate or ""
+  data.nextId = tonumber(decoded.nextId) or (#data.pills + 1)
+  if type(decoded.remind) == "table" then
+    data.remind = decoded.remind
+  end
+end
+
+-- Reminder settings live in data.json (edited from the panel), validated here.
+local function validRemind(r)
+  local h, m, e = tonumber(r.hour), tonumber(r.minute), tonumber(r.every)
+  if h == nil or m == nil or e == nil then
+    return nil
+  end
+  h, m, e = math.floor(h), math.floor(m), math.floor(e)
+  if h < 0 or h > 23 or m < 0 or m > 59 or e < 5 or e > 240 then
+    return nil
+  end
+  return { enabled = r.enabled ~= false, hour = h, minute = m, every = e }
+end
+
+-- ── state ────────────────────────────────────────────────────────────────
+
+local publishedDate = ""
+
+local function publish()
+  local date = today()
+  publishedDate = date
+  local rows = {}
+  for _, p in ipairs(data.pills) do
+    table.insert(rows, {
+      id = p.id,
+      name = p.name or "",
+      unit = p.unit or "",
+      dose = p.dose or "",
+      doseB = p.doseB or "",
+      alt = p.alt == true,
+      todayDose = doseFor(p, date),
+    })
+  end
+  noctalia.state.set("pill.state", { pills = rows, taken = data.takenDate == date, remind = data.remind })
+end
+
+local function findPill(id)
+  for i, p in ipairs(data.pills) do
+    if p.id == id then
+      return p, i
+    end
+  end
+  return nil, nil
+end
+
+local function str(v)
+  return if type(v) == "string" then v else ""
+end
+
+local function handle(cmd)
+  local op = cmd.op
+  if op == "add" then
+    if str(cmd.name) == "" or str(cmd.dose) == "" then
+      return
+    end
+    table.insert(data.pills, {
+      id = data.nextId,
+      name = str(cmd.name),
+      unit = str(cmd.unit),
+      dose = str(cmd.dose),
+      doseB = str(cmd.doseB),
+      alt = cmd.alt == true and str(cmd.doseB) ~= "",
+      anchor = today(), -- today takes the first dose
+    })
+    data.nextId += 1
+  elseif op == "remove" then
+    local _, i = findPill(cmd.id)
+    if i == nil then
+      return
+    end
+    table.remove(data.pills, i)
+  elseif op == "swap" then
+    local p = findPill(cmd.id)
+    if p == nil then
+      return
+    end
+    p.anchor = shiftDate(p.anchor or today(), 1)
+  elseif op == "take" then
+    data.takenDate = today()
+  elseif op == "settings" then
+    local r = validRemind(cmd)
+    if r == nil then
+      return
+    end
+    data.remind = r
+    lastRemindAt = 0 -- apply the new schedule right away
+  elseif op == "untake" then
+    data.takenDate = ""
+    lastRemindAt = 0
+  else
+    return
+  end
+  save()
+  publish()
+end
+
+noctalia.state.watch("pill.cmd", function(cmd)
+  if type(cmd) == "table" then
+    handle(cmd)
+    noctalia.state.set("pill.cmd", nil)
+  end
+end)
+
+-- ── reminders ────────────────────────────────────────────────────────────
+
+local function maybeRemind()
+  local r = data.remind
+  if not r.enabled or data.takenDate == today() or #data.pills == 0 then
+    return
+  end
+  local now = os.date("*t")
+  local startMin = r.hour * 60 + r.minute
+  if now.hour * 60 + now.min < startMin then
+    return
+  end
+  if os.time() - lastRemindAt < r.every * 60 then
+    return
+  end
+  lastRemindAt = os.time()
+  local parts = {}
+  for _, p in ipairs(data.pills) do
+    table.insert(parts, `{p.name} {doseFor(p, today())} {p.unit}`)
+  end
+  noctalia.notify(noctalia.tr("title"), noctalia.tr("notifications.remind", { list = table.concat(parts, ", ") }))
+end
+
+function update()
+  if today() ~= publishedDate then
+    lastRemindAt = 0
+    publish() -- midnight: dot turns red, alternating doses flip
+  end
+  maybeRemind()
+end
+
+load()
+data.remind = validRemind(data.remind) or table.clone(DEFAULT_REMIND)
+assert(validRemind({ hour = 24, minute = 0, every = 30 }) == nil and validRemind({ hour = 9, minute = 0, every = 4 }) == nil)
+publish()

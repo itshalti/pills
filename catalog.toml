@@ -1,0 +1,15 @@
+# Local plugin source index: one [[plugin]] row per plugin subdirectory.
+
+[[plugin]]
+id = "halti/pill-tracker"
+name = "Pill Tracker"
+version = "1.0.0"
+updated_at = 1795994971
+added_at = 1795994971
+author = "halti"
+license = "MIT"
+icon = "pill"
+description = "Daily pill tracker with alternating doses and repeating reminders."
+deprecated = false
+plugin_api = 43
+tags = ["bar", "panel", "service", "health", "reminder"]
