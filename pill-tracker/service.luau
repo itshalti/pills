@@ -15,19 +15,17 @@ local function today(): string
   return os.date("%Y-%m-%d")
 end
 
--- Whole-day number for a YYYY-MM-DD string; noon avoids DST edges.
-local function dayNumber(s: string): number?
+-- Local noon of a YYYY-MM-DD date (os.time normalizes day overflow, e.g. Jan 32 -> Feb 1).
+local function noonTime(s: string, addDays: number?): number?
   local y, m, d = string.match(s or "", "^(%d+)-(%d+)-(%d+)$")
   if y == nil then
     return nil
   end
-  local t = os.time({ year = tonumber(y), month = tonumber(m), day = tonumber(d), hour = 12 })
-  return math.floor(t / 86400)
+  return os.time({ year = tonumber(y), month = tonumber(m), day = tonumber(d) + (addDays or 0), hour = 12 })
 end
 
 local function shiftDate(s: string, days: number): string
-  local n = dayNumber(s) or dayNumber(today())
-  return os.date("%Y-%m-%d", (n + days) * 86400 + 43200)
+  return os.date("%Y-%m-%d", noonTime(s, days) or noonTime(today(), days))
 end
 
 -- Dose due on `date`: alternating pills take dose on anchor-parity days, doseB on the others.
@@ -35,11 +33,13 @@ local function doseFor(pill, date: string): string
   if not pill.alt then
     return pill.dose or ""
   end
-  local a, t = dayNumber(pill.anchor), dayNumber(date)
+  local a, t = noonTime(pill.anchor), noonTime(date)
   if a == nil or t == nil then
     return pill.dose or ""
   end
-  return if (t - a) % 2 == 0 then (pill.dose or "") else (pill.doseB or "")
+  -- DST makes a "day" 23-25h; rounding keeps the day count exact in every time zone.
+  local days = math.floor((t - a) / 86400 + 0.5)
+  return if days % 2 == 0 then (pill.dose or "") else (pill.doseB or "")
 end
 
 -- Self-check: alternation runs straight across month ends and is not shifted by skipped days.
@@ -74,6 +74,11 @@ local function load()
   local raw = path and noctalia.readFile(path)
   local decoded = raw and noctalia.json.decode(raw)
   if type(decoded) ~= "table" then
+    if raw ~= nil and raw ~= "" then
+      -- keep the unreadable file, or the next save would overwrite the only copy
+      noctalia.writeFile(path .. ".broken", raw)
+      noctalia.log("pill-tracker: data.json unreadable, copied to data.json.broken")
+    end
     return
   end
   if type(decoded.pills) == "table" then
