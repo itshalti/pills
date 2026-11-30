@@ -61,11 +61,19 @@ local function dataPath()
   return if dir ~= nil then dir .. "/data.json" else nil
 end
 
+-- Write to a temp file and rename over data.json, so a crash mid-write never leaves half a file.
 local function save()
   local path = dataPath()
   local encoded = noctalia.json.encode(data)
-  if path ~= nil and encoded ~= nil then
-    noctalia.writeFile(path, encoded)
+  if path == nil or encoded == nil then
+    return
+  end
+  local ok, err = noctalia.writeFile(path .. ".tmp", encoded)
+  if ok then
+    ok, err = noctalia.renameFile(path .. ".tmp", path)
+  end
+  if not ok then
+    noctalia.notifyError(noctalia.tr("title"), noctalia.tr("notifications.save_failed", { err = tostring(err) }))
   end
 end
 
@@ -81,11 +89,17 @@ local function load()
     end
     return
   end
-  if type(decoded.pills) == "table" then
-    data.pills = decoded.pills
+  -- keep only well-formed rows: one bad entry must not crash publish() for all
+  local maxId = 0
+  for _, p in ipairs(type(decoded.pills) == "table" and decoded.pills or {}) do
+    if type(p) == "table" and type(p.id) == "number" then
+      table.insert(data.pills, p)
+      maxId = math.max(maxId, p.id)
+    end
   end
   data.takenDate = type(decoded.takenDate) == "string" and decoded.takenDate or ""
-  data.nextId = tonumber(decoded.nextId) or (#data.pills + 1)
+  -- never reuse an id: remove/swap act on the first pill with a matching id
+  data.nextId = math.max(tonumber(decoded.nextId) or 0, maxId + 1)
   if type(decoded.remind) == "table" then
     data.remind = decoded.remind
   end
@@ -193,6 +207,19 @@ noctalia.state.watch("pill.cmd", function(cmd)
   end
 end)
 
+-- CLI / keybind: noctalia msg plugin halti/pill-tracker:service all take|untake
+-- or: ... all cmd '{"op":"add","name":"X","dose":"1","unit":"mg"}'
+function onIpc(event, payload)
+  if event == "take" or event == "untake" then
+    handle({ op = event })
+  elseif event == "cmd" then
+    local cmd = noctalia.json.decode(payload or "")
+    if type(cmd) == "table" then
+      handle(cmd)
+    end
+  end
+end
+
 -- ── reminders ────────────────────────────────────────────────────────────
 
 local function maybeRemind()
@@ -205,7 +232,9 @@ local function maybeRemind()
   if now.hour * 60 + now.min < startMin then
     return
   end
-  if os.time() - lastRemindAt < r.every * 60 then
+  local since = os.time() - lastRemindAt
+  -- since < 0: the clock was set back; don't stay silent until it catches up
+  if since >= 0 and since < r.every * 60 then
     return
   end
   lastRemindAt = os.time()

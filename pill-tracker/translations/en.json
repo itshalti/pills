@@ -1,7 +1,8 @@
 {
   "title": "Pills",
   "notifications": {
-    "remind": "Time to take your pills: {list}"
+    "remind": "Time to take your pills: {list}",
+    "save_failed": "Could not save pills: {err}"
   },
   "panel": {
     "alternate": "Different dose every other day",
