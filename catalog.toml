@@ -3,7 +3,7 @@
 [[plugin]]
 id = "halti/pill-tracker"
 name = "Pill Tracker"
-version = "1.0.0"
+version = "1.1.0"
 updated_at = 1795994971
 added_at = 1795994971
 author = "halti"
