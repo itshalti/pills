@@ -1,27 +1,43 @@
 --!nonstrict
--- Pill Tracker bar widget: dot is red until today's pills are marked taken, then green.
+-- Pill Tracker bar widget: white = no pills, red = an intake time has come and isn't marked,
+-- green = nothing overdue. Left click opens the panel, middle click marks due pills taken.
 
 local RED = "#e5484d"
 local GREEN = "#30a46c"
 local WHITE = "#ffffff" -- no pills set
 
 local function apply(state)
-  local taken = type(state) == "table" and state.taken == true
-  local pills = type(state) == "table" and type(state.pills) == "table" and state.pills or {}
+  local s = if type(state) == "table" then state else {}
+  local pills = if type(s.pills) == "table" then s.pills else {}
+  local overdue = tonumber(s.overdue) or 0
   barWidget.setGlyph("circle-filled")
-  barWidget.setGlyphColor(if #pills == 0 then WHITE elseif taken then GREEN else RED, "script") -- "script" mode = raw hex, not a theme role
-  local parts = {}
+  -- "script" mode = raw hex, not a theme role
+  barWidget.setGlyphColor(if #pills == 0 then WHITE elseif overdue > 0 then RED else GREEN, "script")
+
+  local lines = {}
   for _, p in ipairs(pills) do
-    table.insert(parts, `{p.name} {p.todayDose} {p.unit}`)
+    for _, slot in ipairs(p.slots or {}) do
+      table.insert(lines, `{if slot.taken then "✓" else "○"} {slot.time}  {p.name} {p.todayDose} {p.unit}`)
+    end
   end
-  local list = if #parts > 0 then table.concat(parts, "\n") else noctalia.tr("tooltip.empty")
-  barWidget.setTooltip((if taken then noctalia.tr("tooltip.taken") else noctalia.tr("tooltip.not_taken")) .. "\n" .. list)
+  table.sort(lines, function(a, b)
+    return string.sub(a, 5) < string.sub(b, 5) -- by time, after the mark
+  end)
+  local head = if #pills == 0
+    then noctalia.tr("tooltip.empty")
+    elseif overdue > 0 then noctalia.tr("tooltip.overdue", { n = overdue })
+    else noctalia.tr("tooltip.ok")
+  barWidget.setTooltip(if #lines > 0 then head .. "\n" .. table.concat(lines, "\n") else head)
 end
 
 noctalia.state.watch("pill.state", apply)
 
 function onClick()
   noctalia.togglePanel("halti/pill-tracker:panel")
+end
+
+function onMiddleClick()
+  noctalia.state.set("pill.cmd", { op = "take" })
 end
 
 -- watch only fires on later changes, so read the current value once.

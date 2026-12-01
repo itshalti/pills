@@ -1,40 +1,67 @@
 {
   "title": "Pills",
   "notifications": {
-    "remind": "Time to take your pills: {list}",
+    "remind": "Time to take: {list}",
     "save_failed": "Could not save pills: {err}"
   },
   "panel": {
     "alternate": "Different dose every other day",
+    "all_taken": "All taken today",
+    "cancel": "Cancel",
+    "create": "Create",
+    "delete_confirm": "Delete {name}",
     "dose": "Dose",
     "dose_a": "Dose A",
     "dose_b": "Dose B",
+    "doses_alt": "Alternating: {a} / {b} {unit}",
+    "edit": "Edit",
+    "edit_pill": "Edit pill",
     "empty": "No pills yet.",
+    "every_n": "Every N days",
+    "fill_all": "Check the name, dose, times (HH:MM) and schedule.",
+    "mark": "Mark taken",
     "name": "Name",
-    "remove": "Remove",
+    "new_pill": "New pill",
+    "not_today": "Not today",
+    "remove": "Delete",
+    "save": "Save",
+    "schedule": "Schedule",
+    "settings": "Reminder settings",
     "swap": "Swap today's dose",
     "take": "I took my pills",
+    "times": "Times",
+    "times_hint": "Times as HH:MM, comma separated: 09:00, 21:00",
     "today": "Today: {dose} {unit}",
     "unit": "Unit",
-    "untake": "Undo",
-    "create": "Create",
-    "new_pill": "New pill",
-    "fill_all": "Fill in the name and dose(s).",
-    "doses_alt": "Alternating: {a} / {b} {unit}",
-    "settings": "Reminder settings",
-    "cancel": "Cancel"
+    "unmark": "Undo"
+  },
+  "sched": {
+    "daily": "Every day",
+    "every": "Every N days",
+    "weekdays": "Weekdays"
+  },
+  "sched_text": {
+    "every": "Every {n} days"
+  },
+  "days": {
+    "1": "Mo",
+    "2": "Tu",
+    "3": "We",
+    "4": "Th",
+    "5": "Fr",
+    "6": "Sa",
+    "7": "Su"
   },
   "settings": {
     "enabled": "Reminders",
-    "time": "Start time (HH:MM)",
     "every": "Repeat every (min)",
-    "hint": "Reminders repeat until you press \"I took my pills\". Interval 5-240 min.",
-    "save": "Save",
-    "invalid": "Time must be HH:MM, interval 5-240 minutes."
+    "hint": "A reminder comes when an intake time arrives and repeats until it is marked. Interval 5-240 min.",
+    "invalid": "Interval must be 5-240 minutes.",
+    "save": "Save"
   },
   "tooltip": {
     "empty": "No pills set",
-    "not_taken": "Not taken today",
-    "taken": "Taken today"
+    "ok": "Nothing overdue",
+    "overdue": "Overdue: {n}"
   }
 }
