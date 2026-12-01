@@ -4,12 +4,16 @@ A pill tracker plugin for [Noctalia](https://noctalia.dev) (v5, plugin API 43+).
 
 <img src="assets/screenshot.png" alt="Pill Tracker panel" width="300">
 
-- Bar dot: **red** until today's pills are marked taken, **green** after "I took my pills". Resets at midnight.
-- Panel on click: list of pills and a "+ New pill" button (name, dose, unit).
-- "Different dose every other day" toggle: two doses that alternate strictly day by day (40 / 60 mg…), with no glitches at month boundaries. The ⇄ button swaps which dose is today's.
-- Reminders (gear icon in the panel): start time and repeat interval — notifications keep coming until you press "I took my pills".
+- Bar dot: **red** when an intake time has passed and isn't marked, **green** when nothing is overdue, **white** when no pills are set. Left click opens the panel, middle click marks due pills taken.
+- Each pill has its own intake times (`08:00, 20:00`); every time is a separate button you tick in the panel.
+- Schedules: every day, every N days, or chosen weekdays.
+- "Different dose every other day" (daily pills): two doses that alternate strictly day by day (40 / 60 mg…), with no glitches at month boundaries or DST. The ⇄ button swaps which dose is today's.
+- Edit pills in place; deleting asks for confirmation.
+- Reminders: a notification when an intake time arrives, repeated (interval set under the gear icon) until you mark it.
 - English and Russian UI.
-- Mark pills taken from a keybind or script: `noctalia msg plugin halti/pill-tracker:service all take` (`untake` to undo).
+- Mark due pills taken from a keybind or script: `noctalia msg plugin halti/pill-tracker:service all take` (`untake` clears today's marks).
+
+Upgrading from 1.x: your pills are kept; the old reminder time becomes each pill's intake time.
 
 ## Installation
 
