@@ -1,0 +1,68 @@
+{
+  "title": "Prášky",
+  "notifications": {
+    "remind": "Čas vzít: {list}",
+    "save_failed": "Prášky se nepodařilo uložit: {err}"
+  },
+  "panel": {
+    "alternate": "Jiná dávka obden",
+    "all_taken": "Dnes vše vzato",
+    "cancel": "Zrušit",
+    "create": "Vytvořit",
+    "default_unit": "mg",
+    "delete_confirm": "Smazat {name}",
+    "dose": "Dávka",
+    "dose_a": "Dávka A",
+    "dose_b": "Dávka B",
+    "doses_alt": "Střídavě: {a} / {b} {unit}",
+    "edit": "Upravit",
+    "edit_pill": "Upravit prášek",
+    "empty": "Zatím žádné prášky.",
+    "every_n": "Každých N dní",
+    "fill_all": "Zkontroluj název, dávku, časy (HH:MM) a rozvrh.",
+    "mark": "Označit jako vzaté",
+    "name": "Název",
+    "new_pill": "Nový prášek",
+    "not_today": "Dnes ne",
+    "remove": "Smazat",
+    "save": "Uložit",
+    "schedule": "Rozvrh",
+    "settings": "Nastavení připomínek",
+    "swap": "Prohodit dnešní dávku",
+    "take": "Vzal jsem",
+    "times": "Časy",
+    "times_hint": "Časy ve formátu HH:MM oddělené čárkou: 09:00, 21:00",
+    "today": "Dnes: {dose} {unit}",
+    "unit": "Jednotka",
+    "unmark": "Zpět"
+  },
+  "sched": {
+    "daily": "Každý den",
+    "every": "Každých N dní",
+    "weekdays": "Dny v týdnu"
+  },
+  "sched_text": {
+    "every": "Každých {n} dní"
+  },
+  "days": {
+    "1": "Po",
+    "2": "Út",
+    "3": "St",
+    "4": "Čt",
+    "5": "Pá",
+    "6": "So",
+    "7": "Ne"
+  },
+  "settings": {
+    "enabled": "Připomínky",
+    "every": "Opakovat každých (min)",
+    "hint": "Připomínka přijde v čas užití a opakuje se, dokud ji neoznačíš. Interval 5-240 min.",
+    "invalid": "Interval musí být 5-240 minut.",
+    "save": "Uložit"
+  },
+  "tooltip": {
+    "empty": "Žádné prášky",
+    "ok": "Nic po termínu",
+    "overdue": "Po termínu: {n}"
+  }
+}

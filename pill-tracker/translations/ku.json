@@ -1,0 +1,68 @@
+{
+  "title": "Derman",
+  "notifications": {
+    "remind": "Dema vexwarinê ye: {list}",
+    "save_failed": "Derman nehatin tomarkirin: {err}"
+  },
+  "panel": {
+    "alternate": "Rojek di navberê de dozeke din",
+    "all_taken": "Îro hemû hatin vexwarin",
+    "cancel": "Betal bike",
+    "create": "Çêke",
+    "default_unit": "mg",
+    "delete_confirm": "{name} jê bibe",
+    "dose": "Doz",
+    "dose_a": "Doza A",
+    "dose_b": "Doza B",
+    "doses_alt": "Bi dorê: {a} / {b} {unit}",
+    "edit": "Biguherîne",
+    "edit_pill": "Dermanê biguherîne",
+    "empty": "Hîn derman tune.",
+    "every_n": "Her N rojan",
+    "fill_all": "Nav, doz, dem (HH:MM) û bernameyê kontrol bike.",
+    "mark": "Wekî vexwarî nîşan bike",
+    "name": "Nav",
+    "new_pill": "Dermanê nû",
+    "not_today": "Ne îro",
+    "remove": "Jê bibe",
+    "save": "Tomar bike",
+    "schedule": "Bername",
+    "settings": "Mîhengên bîrxistinê",
+    "swap": "Doza îro biguherîne",
+    "take": "Min vexwar",
+    "times": "Dem",
+    "times_hint": "Dem bi awayê HH:MM, bi bêhnokê veqetandî: 09:00, 21:00",
+    "today": "Îro: {dose} {unit}",
+    "unit": "Yekîne",
+    "unmark": "Paşve bigerîne"
+  },
+  "sched": {
+    "daily": "Her roj",
+    "every": "Her N rojan",
+    "weekdays": "Rojên hefteyê"
+  },
+  "sched_text": {
+    "every": "Her {n} rojan"
+  },
+  "days": {
+    "1": "Duş",
+    "2": "Sêş",
+    "3": "Çar",
+    "4": "Pên",
+    "5": "În",
+    "6": "Şem",
+    "7": "Yek"
+  },
+  "settings": {
+    "enabled": "Bîrxistin",
+    "every": "Dubare bike her (deq)",
+    "hint": "Bîrxistin di dema vexwarinê de tê û dubare dibe heta ku tu nîşan bikî. Navber 5-240 deq.",
+    "invalid": "Navber divê 5-240 deqîqe be.",
+    "save": "Tomar bike"
+  },
+  "tooltip": {
+    "empty": "Derman tune",
+    "ok": "Tiştek dereng nîn e",
+    "overdue": "Dereng: {n}"
+  }
+}

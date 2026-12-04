@@ -1,0 +1,68 @@
+{
+  "title": "Haplar",
+  "notifications": {
+    "remind": "Alma zamanı: {list}",
+    "save_failed": "Haplar kaydedilemedi: {err}"
+  },
+  "panel": {
+    "alternate": "Gün aşırı farklı doz",
+    "all_taken": "Bugün hepsi alındı",
+    "cancel": "İptal",
+    "create": "Oluştur",
+    "default_unit": "mg",
+    "delete_confirm": "{name} sil",
+    "dose": "Doz",
+    "dose_a": "Doz A",
+    "dose_b": "Doz B",
+    "doses_alt": "Dönüşümlü: {a} / {b} {unit}",
+    "edit": "Düzenle",
+    "edit_pill": "Hapı düzenle",
+    "empty": "Henüz hap yok.",
+    "every_n": "Her N günde",
+    "fill_all": "Adı, dozu, saatleri (SS:DD) ve programı kontrol et.",
+    "mark": "Alındı olarak işaretle",
+    "name": "Ad",
+    "new_pill": "Yeni hap",
+    "not_today": "Bugün değil",
+    "remove": "Sil",
+    "save": "Kaydet",
+    "schedule": "Program",
+    "settings": "Hatırlatıcı ayarları",
+    "swap": "Bugünkü dozu değiştir",
+    "take": "Aldım",
+    "times": "Saatler",
+    "times_hint": "Saatler SS:DD biçiminde, virgülle ayrılmış: 09:00, 21:00",
+    "today": "Bugün: {dose} {unit}",
+    "unit": "Birim",
+    "unmark": "Geri al"
+  },
+  "sched": {
+    "daily": "Her gün",
+    "every": "Her N günde",
+    "weekdays": "Haftanın günleri"
+  },
+  "sched_text": {
+    "every": "Her {n} günde"
+  },
+  "days": {
+    "1": "Pt",
+    "2": "Sa",
+    "3": "Ça",
+    "4": "Pe",
+    "5": "Cu",
+    "6": "Ct",
+    "7": "Pz"
+  },
+  "settings": {
+    "enabled": "Hatırlatıcılar",
+    "every": "Tekrarla (dk)",
+    "hint": "Hatırlatıcı alma saatinde gelir ve işaretlenene kadar tekrarlanır. Aralık 5-240 dk.",
+    "invalid": "Aralık 5-240 dakika olmalı.",
+    "save": "Kaydet"
+  },
+  "tooltip": {
+    "empty": "Hap yok",
+    "ok": "Geciken yok",
+    "overdue": "Geciken: {n}"
+  }
+}

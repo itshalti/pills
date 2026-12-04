@@ -1,0 +1,68 @@
+{
+  "title": "Tabletki",
+  "notifications": {
+    "remind": "Čas pryniać: {list}",
+    "save_failed": "Nie ŭdałosia zachavać tabletki: {err}"
+  },
+  "panel": {
+    "alternate": "Inšaja doza praz dzień",
+    "all_taken": "Usio pryniata",
+    "cancel": "Skasavać",
+    "create": "Stvaryć",
+    "default_unit": "mg",
+    "delete_confirm": "Vydalić {name}",
+    "dose": "Doza",
+    "dose_a": "Doza A",
+    "dose_b": "Doza B",
+    "doses_alt": "Čarhavannie: {a} / {b} {unit}",
+    "edit": "Zmianić",
+    "edit_pill": "Zmianić tabletku",
+    "empty": "Tabletak pakul niama.",
+    "every_n": "Kožnyja N dzion",
+    "fill_all": "Pravier nazvu, dozu, čas (HH:MM) i rasklad.",
+    "mark": "Adznačyć",
+    "name": "Nazva",
+    "new_pill": "Novaja tabletka",
+    "not_today": "Sionnia nie treba",
+    "remove": "Vydalić",
+    "save": "Zachavać",
+    "schedule": "Rasklad",
+    "settings": "Nałady napaminaŭ",
+    "swap": "Pamianiać sionniašniuju dozu",
+    "take": "Pryniaŭ",
+    "times": "Čas",
+    "times_hint": "Čas HH:MM praz kosku: 09:00, 21:00",
+    "today": "Sionnia: {dose} {unit}",
+    "unit": "Adz.",
+    "unmark": "Skasavać"
+  },
+  "sched": {
+    "daily": "Kožny dzień",
+    "every": "Kožnyja N dzion",
+    "weekdays": "Pa dniach tydnia"
+  },
+  "sched_text": {
+    "every": "Kožnyja {n} dz."
+  },
+  "days": {
+    "1": "Pn",
+    "2": "Aŭ",
+    "3": "Sr",
+    "4": "Čc",
+    "5": "Pt",
+    "6": "Sb",
+    "7": "Nd"
+  },
+  "settings": {
+    "enabled": "Napaminy",
+    "every": "Paŭtarać kožnyja (chv)",
+    "hint": "Napamin prychodzić, kali nadychodzić čas pryjomu, i paŭtarajecca, pakul jaho nie adznačyš. Interval 5-240 chv.",
+    "invalid": "Interval 5-240 chvilin.",
+    "save": "Zachavać"
+  },
+  "tooltip": {
+    "empty": "Tabletki nie zadadzieny",
+    "ok": "Usio pa hrafiku",
+    "overdue": "Praterminavana: {n}"
+  }
+}

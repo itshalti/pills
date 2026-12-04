@@ -1,0 +1,68 @@
+{
+  "title": "Thuốc",
+  "notifications": {
+    "remind": "Đến giờ uống: {list}",
+    "save_failed": "Không thể lưu thuốc: {err}"
+  },
+  "panel": {
+    "alternate": "Liều khác nhau cách ngày",
+    "all_taken": "Hôm nay đã uống hết",
+    "cancel": "Hủy",
+    "create": "Tạo",
+    "default_unit": "mg",
+    "delete_confirm": "Xóa {name}",
+    "dose": "Liều",
+    "dose_a": "Liều A",
+    "dose_b": "Liều B",
+    "doses_alt": "Xen kẽ: {a} / {b} {unit}",
+    "edit": "Sửa",
+    "edit_pill": "Sửa thuốc",
+    "empty": "Chưa có thuốc.",
+    "every_n": "Mỗi N ngày",
+    "fill_all": "Kiểm tra tên, liều, giờ (HH:MM) và lịch.",
+    "mark": "Đánh dấu đã uống",
+    "name": "Tên",
+    "new_pill": "Thuốc mới",
+    "not_today": "Không phải hôm nay",
+    "remove": "Xóa",
+    "save": "Lưu",
+    "schedule": "Lịch",
+    "settings": "Cài đặt nhắc nhở",
+    "swap": "Đổi liều hôm nay",
+    "take": "Tôi đã uống",
+    "times": "Giờ",
+    "times_hint": "Giờ dạng HH:MM, cách nhau bằng dấu phẩy: 09:00, 21:00",
+    "today": "Hôm nay: {dose} {unit}",
+    "unit": "Đơn vị",
+    "unmark": "Hoàn tác"
+  },
+  "sched": {
+    "daily": "Mỗi ngày",
+    "every": "Mỗi N ngày",
+    "weekdays": "Các ngày trong tuần"
+  },
+  "sched_text": {
+    "every": "Mỗi {n} ngày"
+  },
+  "days": {
+    "1": "T2",
+    "2": "T3",
+    "3": "T4",
+    "4": "T5",
+    "5": "T6",
+    "6": "T7",
+    "7": "CN"
+  },
+  "settings": {
+    "enabled": "Nhắc nhở",
+    "every": "Lặp lại mỗi (phút)",
+    "hint": "Nhắc nhở đến vào giờ uống và lặp lại cho đến khi bạn đánh dấu. Khoảng 5-240 phút.",
+    "invalid": "Khoảng thời gian phải là 5-240 phút.",
+    "save": "Lưu"
+  },
+  "tooltip": {
+    "empty": "Chưa có thuốc",
+    "ok": "Không có gì trễ",
+    "overdue": "Trễ: {n}"
+  }
+}

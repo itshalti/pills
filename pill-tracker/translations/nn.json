@@ -1,0 +1,68 @@
+{
+  "title": "Tablettar",
+  "notifications": {
+    "remind": "Tid for å ta: {list}",
+    "save_failed": "Kunne ikkje lagre tablettane: {err}"
+  },
+  "panel": {
+    "alternate": "Annan dose annakvar dag",
+    "all_taken": "Alt teke i dag",
+    "cancel": "Avbryt",
+    "create": "Opprett",
+    "default_unit": "mg",
+    "delete_confirm": "Slett {name}",
+    "dose": "Dose",
+    "dose_a": "Dose A",
+    "dose_b": "Dose B",
+    "doses_alt": "Vekslande: {a} / {b} {unit}",
+    "edit": "Rediger",
+    "edit_pill": "Rediger tablett",
+    "empty": "Ingen tablettar enno.",
+    "every_n": "Kvar N. dag",
+    "fill_all": "Sjekk namn, dose, tider (TT:MM) og plan.",
+    "mark": "Merk som teken",
+    "name": "Namn",
+    "new_pill": "Ny tablett",
+    "not_today": "Ikkje i dag",
+    "remove": "Slett",
+    "save": "Lagre",
+    "schedule": "Plan",
+    "settings": "Innstillingar for påminningar",
+    "swap": "Byt dagens dose",
+    "take": "Eg har teke dei",
+    "times": "Tider",
+    "times_hint": "Tider som TT:MM, skilde med komma: 09:00, 21:00",
+    "today": "I dag: {dose} {unit}",
+    "unit": "Eining",
+    "unmark": "Angre"
+  },
+  "sched": {
+    "daily": "Kvar dag",
+    "every": "Kvar N. dag",
+    "weekdays": "Vekedagar"
+  },
+  "sched_text": {
+    "every": "Kvar {n}. dag"
+  },
+  "days": {
+    "1": "Må",
+    "2": "Ty",
+    "3": "On",
+    "4": "To",
+    "5": "Fr",
+    "6": "La",
+    "7": "Su"
+  },
+  "settings": {
+    "enabled": "Påminningar",
+    "every": "Gjenta kvar (min)",
+    "hint": "Ei påminning kjem når tida for inntak kjem, og blir gjenteken til du merkjer ho. Intervall 5-240 min.",
+    "invalid": "Intervallet må vere 5-240 minutt.",
+    "save": "Lagre"
+  },
+  "tooltip": {
+    "empty": "Ingen tablettar",
+    "ok": "Ingenting forseinka",
+    "overdue": "Forseinka: {n}"
+  }
+}

@@ -9,6 +9,7 @@
     "all_taken": "Всё выпито",
     "cancel": "Отмена",
     "create": "Создать",
+    "default_unit": "мг",
     "delete_confirm": "Удалить {name}",
     "dose": "Доза",
     "dose_a": "Доза A",

@@ -9,7 +9,7 @@ plugin *source*: `catalog.toml` + one folder per plugin (`pill-tracker/`).
 - `pill-tracker/service.luau` — the only owner of data. Loads/saves `data.json`, computes today's dose, publishes state, sends reminders, handles commands and IPC.
 - `pill-tracker/bar.luau` — dot in the bar: white = no pills, red = an intake time passed unmarked, green = nothing overdue. Middle click = take (manifest sets `[widget.actions] middle = "none"` so the click reaches `onMiddleClick`).
 - `pill-tracker/panel.luau` — popup with three views: list (cards with one button per intake time, edit, delete-with-confirm), form (create and edit share it), reminder settings.
-- `pill-tracker/translations/{en,ru}.json` — all UI strings via `noctalia.tr`. Keep both files' keys identical.
+- `pill-tracker/translations/<lang>.json` — all UI strings via `noctalia.tr`, one file per Noctalia language (29, same codes as `/usr/share/noctalia/assets/translations/`).
 - `catalog.toml` — source index; required by Noctalia for any source (git or path).
 - `tests/ipc-smoke.sh` — end-to-end test against the running shell.
 
@@ -36,6 +36,17 @@ plugin *source*: `catalog.toml` + one folder per plugin (`pill-tracker/`).
 - `update()` runs every 30 s: resets marks at a new day, republishes when the overdue count changes
   (that's what turns the dot red at an intake time), and sends reminders (immediately when a new slot
   becomes due, then every `remind.every` minutes while anything is overdue).
+
+## Translations
+
+- Language is chosen by Noctalia, not the plugin: `noctalia.tr` reads `translations/<lang>.json`
+  for the shell's current language (log line `[i18n] language: …`; override in Settings →
+  Appearance → Language). Nothing to sync in code.
+- Adding or renaming a key: change **every** file, keep `{placeholders}` identical, then run
+  `python3 tests/i18n-check.py` (key + placeholder parity, exits 1 on mismatch).
+- `noctalia.trp` only knows one/other plural forms, so phrase numbers neutrally
+  ("Каждые {n} дн.", "Overdue: {n}") instead of relying on plurals.
+- `panel.default_unit` is the unit prefilled in the new-pill form ("mg", "мг", "毫克").
 
 ## Data safety rules
 
@@ -83,6 +94,7 @@ Logs: `~/.cache/noctalia/noctalia.log` (grep `pill`, `[ERR]`).
 ## Checks before pushing
 
 1. `noctalia plugins lint pill-tracker` — 0 errors.
+   `python3 tests/i18n-check.py` — all files OK.
 2. Service starts cleanly (`started service 'halti/pill-tracker:service'`, no `[ERR]`): its
    built-in asserts cover date math and settings validation and abort the service if broken.
 3. `tests/ipc-smoke.sh` — all pass. It backs up and restores your real `data.json`.

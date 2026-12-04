@@ -1,0 +1,68 @@
+{
+  "title": "Comprimés",
+  "notifications": {
+    "remind": "C'est l'heure : {list}",
+    "save_failed": "Impossible d'enregistrer : {err}"
+  },
+  "panel": {
+    "alternate": "Dose différente un jour sur deux",
+    "all_taken": "Tout est pris aujourd'hui",
+    "cancel": "Annuler",
+    "create": "Créer",
+    "default_unit": "mg",
+    "delete_confirm": "Supprimer {name}",
+    "dose": "Dose",
+    "dose_a": "Dose A",
+    "dose_b": "Dose B",
+    "doses_alt": "En alternance : {a} / {b} {unit}",
+    "edit": "Modifier",
+    "edit_pill": "Modifier le comprimé",
+    "empty": "Aucun comprimé.",
+    "every_n": "Tous les N jours",
+    "fill_all": "Vérifiez le nom, la dose, les heures (HH:MM) et le planning.",
+    "mark": "Marquer comme pris",
+    "name": "Nom",
+    "new_pill": "Nouveau comprimé",
+    "not_today": "Pas aujourd'hui",
+    "remove": "Supprimer",
+    "save": "Enregistrer",
+    "schedule": "Planning",
+    "settings": "Réglages des rappels",
+    "swap": "Échanger la dose du jour",
+    "take": "J'ai pris mes comprimés",
+    "times": "Heures",
+    "times_hint": "Heures au format HH:MM, séparées par des virgules : 09:00, 21:00",
+    "today": "Aujourd'hui : {dose} {unit}",
+    "unit": "Unité",
+    "unmark": "Annuler"
+  },
+  "sched": {
+    "daily": "Tous les jours",
+    "every": "Tous les N jours",
+    "weekdays": "Jours de la semaine"
+  },
+  "sched_text": {
+    "every": "Tous les {n} jours"
+  },
+  "days": {
+    "1": "Lu",
+    "2": "Ma",
+    "3": "Me",
+    "4": "Je",
+    "5": "Ve",
+    "6": "Sa",
+    "7": "Di"
+  },
+  "settings": {
+    "enabled": "Rappels",
+    "every": "Répéter toutes les (min)",
+    "hint": "Un rappel arrive à l'heure de prise et se répète jusqu'à ce qu'elle soit cochée. Intervalle 5-240 min.",
+    "invalid": "L'intervalle doit être de 5 à 240 minutes.",
+    "save": "Enregistrer"
+  },
+  "tooltip": {
+    "empty": "Aucun comprimé",
+    "ok": "Rien en retard",
+    "overdue": "En retard : {n}"
+  }
+}

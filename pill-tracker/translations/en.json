@@ -9,6 +9,7 @@
     "all_taken": "All taken today",
     "cancel": "Cancel",
     "create": "Create",
+    "default_unit": "mg",
     "delete_confirm": "Delete {name}",
     "dose": "Dose",
     "dose_a": "Dose A",

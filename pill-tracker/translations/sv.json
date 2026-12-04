@@ -1,0 +1,68 @@
+{
+  "title": "Tabletter",
+  "notifications": {
+    "remind": "Dags att ta: {list}",
+    "save_failed": "Kunde inte spara tabletter: {err}"
+  },
+  "panel": {
+    "alternate": "Annan dos varannan dag",
+    "all_taken": "Allt taget idag",
+    "cancel": "Avbryt",
+    "create": "Skapa",
+    "default_unit": "mg",
+    "delete_confirm": "Ta bort {name}",
+    "dose": "Dos",
+    "dose_a": "Dos A",
+    "dose_b": "Dos B",
+    "doses_alt": "Växelvis: {a} / {b} {unit}",
+    "edit": "Redigera",
+    "edit_pill": "Redigera tablett",
+    "empty": "Inga tabletter än.",
+    "every_n": "Var N:e dag",
+    "fill_all": "Kontrollera namn, dos, tider (TT:MM) och schema.",
+    "mark": "Markera som tagen",
+    "name": "Namn",
+    "new_pill": "Ny tablett",
+    "not_today": "Inte idag",
+    "remove": "Ta bort",
+    "save": "Spara",
+    "schedule": "Schema",
+    "settings": "Påminnelseinställningar",
+    "swap": "Byt dagens dos",
+    "take": "Jag har tagit dem",
+    "times": "Tider",
+    "times_hint": "Tider som TT:MM, separerade med komma: 09:00, 21:00",
+    "today": "Idag: {dose} {unit}",
+    "unit": "Enhet",
+    "unmark": "Ångra"
+  },
+  "sched": {
+    "daily": "Varje dag",
+    "every": "Var N:e dag",
+    "weekdays": "Veckodagar"
+  },
+  "sched_text": {
+    "every": "Var {n}:e dag"
+  },
+  "days": {
+    "1": "Må",
+    "2": "Ti",
+    "3": "On",
+    "4": "To",
+    "5": "Fr",
+    "6": "Lö",
+    "7": "Sö"
+  },
+  "settings": {
+    "enabled": "Påminnelser",
+    "every": "Upprepa var (min)",
+    "hint": "En påminnelse kommer vid intagstiden och upprepas tills den markeras. Intervall 5-240 min.",
+    "invalid": "Intervallet måste vara 5-240 minuter.",
+    "save": "Spara"
+  },
+  "tooltip": {
+    "empty": "Inga tabletter",
+    "ok": "Inget försenat",
+    "overdue": "Försenade: {n}"
+  }
+}

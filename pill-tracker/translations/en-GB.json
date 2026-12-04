@@ -1,0 +1,68 @@
+{
+  "title": "Pills",
+  "notifications": {
+    "remind": "Time to take: {list}",
+    "save_failed": "Could not save pills: {err}"
+  },
+  "panel": {
+    "alternate": "Different dose every other day",
+    "all_taken": "All taken today",
+    "cancel": "Cancel",
+    "create": "Create",
+    "default_unit": "mg",
+    "delete_confirm": "Delete {name}",
+    "dose": "Dose",
+    "dose_a": "Dose A",
+    "dose_b": "Dose B",
+    "doses_alt": "Alternating: {a} / {b} {unit}",
+    "edit": "Edit",
+    "edit_pill": "Edit pill",
+    "empty": "No pills yet.",
+    "every_n": "Every N days",
+    "fill_all": "Check the name, dose, times (HH:MM) and schedule.",
+    "mark": "Mark taken",
+    "name": "Name",
+    "new_pill": "New pill",
+    "not_today": "Not today",
+    "remove": "Delete",
+    "save": "Save",
+    "schedule": "Schedule",
+    "settings": "Reminder settings",
+    "swap": "Swap today's dose",
+    "take": "I took my pills",
+    "times": "Times",
+    "times_hint": "Times as HH:MM, comma separated: 09:00, 21:00",
+    "today": "Today: {dose} {unit}",
+    "unit": "Unit",
+    "unmark": "Undo"
+  },
+  "sched": {
+    "daily": "Every day",
+    "every": "Every N days",
+    "weekdays": "Weekdays"
+  },
+  "sched_text": {
+    "every": "Every {n} days"
+  },
+  "days": {
+    "1": "Mo",
+    "2": "Tu",
+    "3": "We",
+    "4": "Th",
+    "5": "Fr",
+    "6": "Sa",
+    "7": "Su"
+  },
+  "settings": {
+    "enabled": "Reminders",
+    "every": "Repeat every (min)",
+    "hint": "A reminder comes when an intake time arrives and repeats until it is marked. Interval 5-240 min.",
+    "invalid": "Interval must be 5-240 minutes.",
+    "save": "Save"
+  },
+  "tooltip": {
+    "empty": "No pills set",
+    "ok": "Nothing overdue",
+    "overdue": "Overdue: {n}"
+  }
+}

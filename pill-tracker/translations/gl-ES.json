@@ -1,0 +1,68 @@
+{
+  "title": "Pastillas",
+  "notifications": {
+    "remind": "Hora de tomar: {list}",
+    "save_failed": "Non se puideron gardar as pastillas: {err}"
+  },
+  "panel": {
+    "alternate": "Dose distinta cada dous días",
+    "all_taken": "Todo tomado hoxe",
+    "cancel": "Cancelar",
+    "create": "Crear",
+    "default_unit": "mg",
+    "delete_confirm": "Eliminar {name}",
+    "dose": "Dose",
+    "dose_a": "Dose A",
+    "dose_b": "Dose B",
+    "doses_alt": "Alternando: {a} / {b} {unit}",
+    "edit": "Editar",
+    "edit_pill": "Editar pastilla",
+    "empty": "Aínda non hai pastillas.",
+    "every_n": "Cada N días",
+    "fill_all": "Revisa o nome, a dose, as horas (HH:MM) e o horario.",
+    "mark": "Marcar como tomada",
+    "name": "Nome",
+    "new_pill": "Nova pastilla",
+    "not_today": "Hoxe non",
+    "remove": "Eliminar",
+    "save": "Gardar",
+    "schedule": "Horario",
+    "settings": "Axustes dos lembretes",
+    "swap": "Cambiar a dose de hoxe",
+    "take": "Xa as tomei",
+    "times": "Horas",
+    "times_hint": "Horas en formato HH:MM separadas por comas: 09:00, 21:00",
+    "today": "Hoxe: {dose} {unit}",
+    "unit": "Unidade",
+    "unmark": "Desfacer"
+  },
+  "sched": {
+    "daily": "Todos os días",
+    "every": "Cada N días",
+    "weekdays": "Días da semana"
+  },
+  "sched_text": {
+    "every": "Cada {n} días"
+  },
+  "days": {
+    "1": "Lu",
+    "2": "Ma",
+    "3": "Mé",
+    "4": "Xo",
+    "5": "Ve",
+    "6": "Sá",
+    "7": "Do"
+  },
+  "settings": {
+    "enabled": "Lembretes",
+    "every": "Repetir cada (min)",
+    "hint": "O lembrete chega á hora da toma e repítese ata que a marques. Intervalo 5-240 min.",
+    "invalid": "O intervalo debe ser de 5-240 minutos.",
+    "save": "Gardar"
+  },
+  "tooltip": {
+    "empty": "Sen pastillas",
+    "ok": "Nada pendente",
+    "overdue": "Atrasadas: {n}"
+  }
+}

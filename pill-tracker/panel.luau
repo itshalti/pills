@@ -14,7 +14,7 @@ local formKey = 0 -- bumped to reset input widgets to the draft
 local SCHEDS = { "daily", "every", "weekdays" }
 
 local function emptyDraft(unit)
-  return { id = nil, name = "", dose = "", doseB = "", unit = unit or "mg", alt = false, times = "09:00", sched = 1, every = "2", days = {} }
+  return { id = nil, name = "", dose = "", doseB = "", unit = unit or noctalia.tr("panel.default_unit"), alt = false, times = "09:00", sched = 1, every = "2", days = {} }
 end
 local draft = emptyDraft()
 local sdraft = { enabled = true, every = "30" }

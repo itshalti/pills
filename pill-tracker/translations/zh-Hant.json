@@ -1,0 +1,68 @@
+{
+  "title": "服藥",
+  "notifications": {
+    "remind": "該服藥了：{list}",
+    "save_failed": "無法儲存：{err}"
+  },
+  "panel": {
+    "alternate": "隔天換一種劑量",
+    "all_taken": "今天已全部服用",
+    "cancel": "取消",
+    "create": "建立",
+    "default_unit": "毫克",
+    "delete_confirm": "刪除 {name}",
+    "dose": "劑量",
+    "dose_a": "劑量 A",
+    "dose_b": "劑量 B",
+    "doses_alt": "交替：{a} / {b} {unit}",
+    "edit": "編輯",
+    "edit_pill": "編輯藥品",
+    "empty": "還沒有藥品。",
+    "every_n": "每 N 天",
+    "fill_all": "請檢查名稱、劑量、時間 (HH:MM) 和排程。",
+    "mark": "標記為已服用",
+    "name": "名稱",
+    "new_pill": "新藥品",
+    "not_today": "今天不用",
+    "remove": "刪除",
+    "save": "儲存",
+    "schedule": "排程",
+    "settings": "提醒設定",
+    "swap": "交換今天的劑量",
+    "take": "我已服藥",
+    "times": "時間",
+    "times_hint": "時間格式 HH:MM，以逗號分隔：09:00, 21:00",
+    "today": "今天：{dose} {unit}",
+    "unit": "單位",
+    "unmark": "復原"
+  },
+  "sched": {
+    "daily": "每天",
+    "every": "每 N 天",
+    "weekdays": "按星期"
+  },
+  "sched_text": {
+    "every": "每 {n} 天"
+  },
+  "days": {
+    "1": "一",
+    "2": "二",
+    "3": "三",
+    "4": "四",
+    "5": "五",
+    "6": "六",
+    "7": "日"
+  },
+  "settings": {
+    "enabled": "提醒",
+    "every": "重複間隔（分鐘）",
+    "hint": "到服藥時間時會提醒，並重複直到標記。間隔 5-240 分鐘。",
+    "invalid": "間隔必須為 5-240 分鐘。",
+    "save": "儲存"
+  },
+  "tooltip": {
+    "empty": "未設定藥品",
+    "ok": "沒有逾期",
+    "overdue": "逾期：{n}"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "title": "Gyógyszerek",
+  "notifications": {
+    "remind": "Ideje bevenni: {list}",
+    "save_failed": "Nem sikerült menteni: {err}"
+  },
+  "panel": {
+    "alternate": "Kétnaponta eltérő adag",
+    "all_taken": "Ma minden bevéve",
+    "cancel": "Mégse",
+    "create": "Létrehozás",
+    "default_unit": "mg",
+    "delete_confirm": "{name} törlése",
+    "dose": "Adag",
+    "dose_a": "A adag",
+    "dose_b": "B adag",
+    "doses_alt": "Váltakozva: {a} / {b} {unit}",
+    "edit": "Szerkesztés",
+    "edit_pill": "Gyógyszer szerkesztése",
+    "empty": "Még nincs gyógyszer.",
+    "every_n": "N naponta",
+    "fill_all": "Ellenőrizd a nevet, az adagot, az időpontokat (ÓÓ:PP) és az ütemezést.",
+    "mark": "Bevettnek jelöl",
+    "name": "Név",
+    "new_pill": "Új gyógyszer",
+    "not_today": "Ma nem",
+    "remove": "Törlés",
+    "save": "Mentés",
+    "schedule": "Ütemezés",
+    "settings": "Emlékeztető beállításai",
+    "swap": "Mai adag cseréje",
+    "take": "Bevettem",
+    "times": "Időpontok",
+    "times_hint": "Időpontok ÓÓ:PP formában, vesszővel: 09:00, 21:00",
+    "today": "Ma: {dose} {unit}",
+    "unit": "Egység",
+    "unmark": "Visszavonás"
+  },
+  "sched": {
+    "daily": "Minden nap",
+    "every": "N naponta",
+    "weekdays": "A hét napjai"
+  },
+  "sched_text": {
+    "every": "{n} naponta"
+  },
+  "days": {
+    "1": "H",
+    "2": "K",
+    "3": "Sze",
+    "4": "Cs",
+    "5": "P",
+    "6": "Szo",
+    "7": "V"
+  },
+  "settings": {
+    "enabled": "Emlékeztetők",
+    "every": "Ismétlés (perc)",
+    "hint": "Az emlékeztető a bevétel idején érkezik, és ismétlődik, amíg meg nem jelölöd. Időköz 5-240 perc.",
+    "invalid": "Az időköz 5-240 perc lehet.",
+    "save": "Mentés"
+  },
+  "tooltip": {
+    "empty": "Nincs gyógyszer",
+    "ok": "Nincs elmaradás",
+    "overdue": "Elmaradt: {n}"
+  }
+}

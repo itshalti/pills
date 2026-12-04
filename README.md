@@ -10,7 +10,7 @@ A pill tracker plugin for [Noctalia](https://noctalia.dev) (v5, plugin API 43+).
 - "Different dose every other day" (daily pills): two doses that alternate strictly day by day (40 / 60 mg…), with no glitches at month boundaries or DST. The ⇄ button swaps which dose is today's.
 - Edit pills in place; deleting asks for confirmation.
 - Reminders: a notification when an intake time arrives, repeated (interval set under the gear icon) until you mark it.
-- English and Russian UI.
+- UI in all 29 languages Noctalia ships; it follows the shell's language (Settings → Appearance → Language) automatically. Translations are machine-assisted — corrections welcome as PRs to `pill-tracker/translations/`.
 - Mark due pills taken from a keybind or script: `noctalia msg plugin halti/pill-tracker:service all take` (`untake` clears today's marks).
 
 Upgrading from 1.x: your pills are kept; the old reminder time becomes each pill's intake time.

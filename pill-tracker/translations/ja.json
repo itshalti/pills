@@ -1,0 +1,68 @@
+{
+  "title": "お薬",
+  "notifications": {
+    "remind": "服用の時間です: {list}",
+    "save_failed": "保存できませんでした: {err}"
+  },
+  "panel": {
+    "alternate": "1日おきに別の用量",
+    "all_taken": "今日は全部服用済み",
+    "cancel": "キャンセル",
+    "create": "作成",
+    "default_unit": "mg",
+    "delete_confirm": "{name} を削除",
+    "dose": "用量",
+    "dose_a": "用量 A",
+    "dose_b": "用量 B",
+    "doses_alt": "交互: {a} / {b} {unit}",
+    "edit": "編集",
+    "edit_pill": "薬を編集",
+    "empty": "まだ薬がありません。",
+    "every_n": "N日ごと",
+    "fill_all": "名前、用量、時刻 (HH:MM)、スケジュールを確認してください。",
+    "mark": "服用済みにする",
+    "name": "名前",
+    "new_pill": "新しい薬",
+    "not_today": "今日はなし",
+    "remove": "削除",
+    "save": "保存",
+    "schedule": "スケジュール",
+    "settings": "リマインダー設定",
+    "swap": "今日の用量を入れ替え",
+    "take": "飲みました",
+    "times": "時刻",
+    "times_hint": "時刻は HH:MM 形式でカンマ区切り: 09:00, 21:00",
+    "today": "今日: {dose} {unit}",
+    "unit": "単位",
+    "unmark": "元に戻す"
+  },
+  "sched": {
+    "daily": "毎日",
+    "every": "N日ごと",
+    "weekdays": "曜日指定"
+  },
+  "sched_text": {
+    "every": "{n}日ごと"
+  },
+  "days": {
+    "1": "月",
+    "2": "火",
+    "3": "水",
+    "4": "木",
+    "5": "金",
+    "6": "土",
+    "7": "日"
+  },
+  "settings": {
+    "enabled": "リマインダー",
+    "every": "繰り返し間隔 (分)",
+    "hint": "服用時刻になると通知が届き、チェックするまで繰り返されます。間隔 5〜240 分。",
+    "invalid": "間隔は 5〜240 分にしてください。",
+    "save": "保存"
+  },
+  "tooltip": {
+    "empty": "薬が未登録",
+    "ok": "遅れなし",
+    "overdue": "遅れ: {n}"
+  }
+}

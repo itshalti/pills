@@ -1,0 +1,68 @@
+{
+  "title": "Remédios",
+  "notifications": {
+    "remind": "Hora de tomar: {list}",
+    "save_failed": "Não foi possível salvar: {err}"
+  },
+  "panel": {
+    "alternate": "Dose diferente em dias alternados",
+    "all_taken": "Tudo tomado hoje",
+    "cancel": "Cancelar",
+    "create": "Criar",
+    "default_unit": "mg",
+    "delete_confirm": "Excluir {name}",
+    "dose": "Dose",
+    "dose_a": "Dose A",
+    "dose_b": "Dose B",
+    "doses_alt": "Alternando: {a} / {b} {unit}",
+    "edit": "Editar",
+    "edit_pill": "Editar remédio",
+    "empty": "Nenhum remédio ainda.",
+    "every_n": "A cada N dias",
+    "fill_all": "Confira o nome, a dose, os horários (HH:MM) e a programação.",
+    "mark": "Marcar como tomado",
+    "name": "Nome",
+    "new_pill": "Novo remédio",
+    "not_today": "Hoje não",
+    "remove": "Excluir",
+    "save": "Salvar",
+    "schedule": "Programação",
+    "settings": "Configurações de lembretes",
+    "swap": "Trocar a dose de hoje",
+    "take": "Já tomei",
+    "times": "Horários",
+    "times_hint": "Horários no formato HH:MM, separados por vírgula: 09:00, 21:00",
+    "today": "Hoje: {dose} {unit}",
+    "unit": "Unidade",
+    "unmark": "Desfazer"
+  },
+  "sched": {
+    "daily": "Todos os dias",
+    "every": "A cada N dias",
+    "weekdays": "Dias da semana"
+  },
+  "sched_text": {
+    "every": "A cada {n} dias"
+  },
+  "days": {
+    "1": "Seg",
+    "2": "Ter",
+    "3": "Qua",
+    "4": "Qui",
+    "5": "Sex",
+    "6": "Sáb",
+    "7": "Dom"
+  },
+  "settings": {
+    "enabled": "Lembretes",
+    "every": "Repetir a cada (min)",
+    "hint": "O lembrete chega no horário e se repete até ser marcado. Intervalo 5-240 min.",
+    "invalid": "O intervalo deve ser de 5-240 minutos.",
+    "save": "Salvar"
+  },
+  "tooltip": {
+    "empty": "Nenhum remédio",
+    "ok": "Nada atrasado",
+    "overdue": "Atrasados: {n}"
+  }
+}

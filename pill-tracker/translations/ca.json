@@ -1,0 +1,68 @@
+{
+  "title": "Pastilles",
+  "notifications": {
+    "remind": "Hora de prendre: {list}",
+    "save_failed": "No s'han pogut desar les pastilles: {err}"
+  },
+  "panel": {
+    "alternate": "Dosi diferent cada dos dies",
+    "all_taken": "Tot pres avui",
+    "cancel": "Cancel·la",
+    "create": "Crea",
+    "default_unit": "mg",
+    "delete_confirm": "Suprimeix {name}",
+    "dose": "Dosi",
+    "dose_a": "Dosi A",
+    "dose_b": "Dosi B",
+    "doses_alt": "Alternant: {a} / {b} {unit}",
+    "edit": "Edita",
+    "edit_pill": "Edita la pastilla",
+    "empty": "Encara no hi ha pastilles.",
+    "every_n": "Cada N dies",
+    "fill_all": "Revisa el nom, la dosi, les hores (HH:MM) i l'horari.",
+    "mark": "Marca com a presa",
+    "name": "Nom",
+    "new_pill": "Pastilla nova",
+    "not_today": "Avui no",
+    "remove": "Suprimeix",
+    "save": "Desa",
+    "schedule": "Horari",
+    "settings": "Configuració dels recordatoris",
+    "swap": "Canvia la dosi d'avui",
+    "take": "Ja les he pres",
+    "times": "Hores",
+    "times_hint": "Hores en format HH:MM separades per comes: 09:00, 21:00",
+    "today": "Avui: {dose} {unit}",
+    "unit": "Unitat",
+    "unmark": "Desfés"
+  },
+  "sched": {
+    "daily": "Cada dia",
+    "every": "Cada N dies",
+    "weekdays": "Dies de la setmana"
+  },
+  "sched_text": {
+    "every": "Cada {n} dies"
+  },
+  "days": {
+    "1": "Dl",
+    "2": "Dt",
+    "3": "Dc",
+    "4": "Dj",
+    "5": "Dv",
+    "6": "Ds",
+    "7": "Dg"
+  },
+  "settings": {
+    "enabled": "Recordatoris",
+    "every": "Repeteix cada (min)",
+    "hint": "El recordatori arriba a l'hora de la presa i es repeteix fins que la marquis. Interval 5-240 min.",
+    "invalid": "L'interval ha de ser de 5-240 minuts.",
+    "save": "Desa"
+  },
+  "tooltip": {
+    "empty": "Cap pastilla",
+    "ok": "Res pendent",
+    "overdue": "Endarrerides: {n}"
+  }
+}

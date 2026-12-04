@@ -1,0 +1,68 @@
+{
+  "title": "약",
+  "notifications": {
+    "remind": "복용 시간: {list}",
+    "save_failed": "약을 저장하지 못했습니다: {err}"
+  },
+  "panel": {
+    "alternate": "격일로 다른 용량",
+    "all_taken": "오늘 모두 복용함",
+    "cancel": "취소",
+    "create": "만들기",
+    "default_unit": "mg",
+    "delete_confirm": "{name} 삭제",
+    "dose": "용량",
+    "dose_a": "용량 A",
+    "dose_b": "용량 B",
+    "doses_alt": "번갈아: {a} / {b} {unit}",
+    "edit": "편집",
+    "edit_pill": "약 편집",
+    "empty": "아직 약이 없습니다.",
+    "every_n": "N일마다",
+    "fill_all": "이름, 용량, 시간(HH:MM), 일정을 확인하세요.",
+    "mark": "복용 완료로 표시",
+    "name": "이름",
+    "new_pill": "새 약",
+    "not_today": "오늘은 없음",
+    "remove": "삭제",
+    "save": "저장",
+    "schedule": "일정",
+    "settings": "알림 설정",
+    "swap": "오늘 용량 바꾸기",
+    "take": "복용했어요",
+    "times": "시간",
+    "times_hint": "HH:MM 형식, 쉼표로 구분: 09:00, 21:00",
+    "today": "오늘: {dose} {unit}",
+    "unit": "단위",
+    "unmark": "되돌리기"
+  },
+  "sched": {
+    "daily": "매일",
+    "every": "N일마다",
+    "weekdays": "요일 지정"
+  },
+  "sched_text": {
+    "every": "{n}일마다"
+  },
+  "days": {
+    "1": "월",
+    "2": "화",
+    "3": "수",
+    "4": "목",
+    "5": "금",
+    "6": "토",
+    "7": "일"
+  },
+  "settings": {
+    "enabled": "알림",
+    "every": "반복 간격(분)",
+    "hint": "복용 시간이 되면 알림이 오고 표시할 때까지 반복됩니다. 간격 5-240분.",
+    "invalid": "간격은 5-240분이어야 합니다.",
+    "save": "저장"
+  },
+  "tooltip": {
+    "empty": "약 없음",
+    "ok": "지연 없음",
+    "overdue": "지연: {n}"
+  }
+}

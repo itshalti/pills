@@ -1,0 +1,68 @@
+{
+  "title": "Pillen",
+  "notifications": {
+    "remind": "Tijd om in te nemen: {list}",
+    "save_failed": "Pillen opslaan mislukt: {err}"
+  },
+  "panel": {
+    "alternate": "Om de dag een andere dosis",
+    "all_taken": "Vandaag alles ingenomen",
+    "cancel": "Annuleren",
+    "create": "Aanmaken",
+    "default_unit": "mg",
+    "delete_confirm": "{name} verwijderen",
+    "dose": "Dosis",
+    "dose_a": "Dosis A",
+    "dose_b": "Dosis B",
+    "doses_alt": "Afwisselend: {a} / {b} {unit}",
+    "edit": "Bewerken",
+    "edit_pill": "Pil bewerken",
+    "empty": "Nog geen pillen.",
+    "every_n": "Elke N dagen",
+    "fill_all": "Controleer naam, dosis, tijden (UU:MM) en schema.",
+    "mark": "Markeer als ingenomen",
+    "name": "Naam",
+    "new_pill": "Nieuwe pil",
+    "not_today": "Vandaag niet",
+    "remove": "Verwijderen",
+    "save": "Opslaan",
+    "schedule": "Schema",
+    "settings": "Herinneringsinstellingen",
+    "swap": "Dosis van vandaag wisselen",
+    "take": "Ik heb ze ingenomen",
+    "times": "Tijden",
+    "times_hint": "Tijden als UU:MM, gescheiden door komma's: 09:00, 21:00",
+    "today": "Vandaag: {dose} {unit}",
+    "unit": "Eenheid",
+    "unmark": "Ongedaan maken"
+  },
+  "sched": {
+    "daily": "Elke dag",
+    "every": "Elke N dagen",
+    "weekdays": "Weekdagen"
+  },
+  "sched_text": {
+    "every": "Elke {n} dagen"
+  },
+  "days": {
+    "1": "Ma",
+    "2": "Di",
+    "3": "Wo",
+    "4": "Do",
+    "5": "Vr",
+    "6": "Za",
+    "7": "Zo"
+  },
+  "settings": {
+    "enabled": "Herinneringen",
+    "every": "Herhaal elke (min)",
+    "hint": "Een herinnering komt op het innametijdstip en herhaalt tot je hem markeert. Interval 5-240 min.",
+    "invalid": "Het interval moet 5-240 minuten zijn.",
+    "save": "Opslaan"
+  },
+  "tooltip": {
+    "empty": "Geen pillen",
+    "ok": "Niets te laat",
+    "overdue": "Te laat: {n}"
+  }
+}

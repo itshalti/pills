@@ -1,0 +1,68 @@
+{
+  "title": "Pillole",
+  "notifications": {
+    "remind": "È ora di prendere: {list}",
+    "save_failed": "Impossibile salvare le pillole: {err}"
+  },
+  "panel": {
+    "alternate": "Dose diversa a giorni alterni",
+    "all_taken": "Tutto preso oggi",
+    "cancel": "Annulla",
+    "create": "Crea",
+    "default_unit": "mg",
+    "delete_confirm": "Elimina {name}",
+    "dose": "Dose",
+    "dose_a": "Dose A",
+    "dose_b": "Dose B",
+    "doses_alt": "Alternata: {a} / {b} {unit}",
+    "edit": "Modifica",
+    "edit_pill": "Modifica pillola",
+    "empty": "Nessuna pillola.",
+    "every_n": "Ogni N giorni",
+    "fill_all": "Controlla nome, dose, orari (HH:MM) e programma.",
+    "mark": "Segna come presa",
+    "name": "Nome",
+    "new_pill": "Nuova pillola",
+    "not_today": "Non oggi",
+    "remove": "Elimina",
+    "save": "Salva",
+    "schedule": "Programma",
+    "settings": "Impostazioni promemoria",
+    "swap": "Scambia la dose di oggi",
+    "take": "Le ho prese",
+    "times": "Orari",
+    "times_hint": "Orari nel formato HH:MM separati da virgola: 09:00, 21:00",
+    "today": "Oggi: {dose} {unit}",
+    "unit": "Unità",
+    "unmark": "Annulla"
+  },
+  "sched": {
+    "daily": "Ogni giorno",
+    "every": "Ogni N giorni",
+    "weekdays": "Giorni della settimana"
+  },
+  "sched_text": {
+    "every": "Ogni {n} giorni"
+  },
+  "days": {
+    "1": "Lu",
+    "2": "Ma",
+    "3": "Me",
+    "4": "Gi",
+    "5": "Ve",
+    "6": "Sa",
+    "7": "Do"
+  },
+  "settings": {
+    "enabled": "Promemoria",
+    "every": "Ripeti ogni (min)",
+    "hint": "Il promemoria arriva all'ora dell'assunzione e si ripete finché non la segni. Intervallo 5-240 min.",
+    "invalid": "L'intervallo deve essere di 5-240 minuti.",
+    "save": "Salva"
+  },
+  "tooltip": {
+    "empty": "Nessuna pillola",
+    "ok": "Niente in ritardo",
+    "overdue": "In ritardo: {n}"
+  }
+}

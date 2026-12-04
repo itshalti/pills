@@ -1,0 +1,68 @@
+{
+  "title": "Tabletten",
+  "notifications": {
+    "remind": "Zeit für: {list}",
+    "save_failed": "Tabletten konnten nicht gespeichert werden: {err}"
+  },
+  "panel": {
+    "alternate": "Jeden zweiten Tag andere Dosis",
+    "all_taken": "Heute alles genommen",
+    "cancel": "Abbrechen",
+    "create": "Erstellen",
+    "default_unit": "mg",
+    "delete_confirm": "{name} löschen",
+    "dose": "Dosis",
+    "dose_a": "Dosis A",
+    "dose_b": "Dosis B",
+    "doses_alt": "Abwechselnd: {a} / {b} {unit}",
+    "edit": "Bearbeiten",
+    "edit_pill": "Tablette bearbeiten",
+    "empty": "Noch keine Tabletten.",
+    "every_n": "Alle N Tage",
+    "fill_all": "Prüfe Name, Dosis, Zeiten (HH:MM) und Zeitplan.",
+    "mark": "Als genommen markieren",
+    "name": "Name",
+    "new_pill": "Neue Tablette",
+    "not_today": "Heute nicht",
+    "remove": "Löschen",
+    "save": "Speichern",
+    "schedule": "Zeitplan",
+    "settings": "Erinnerungseinstellungen",
+    "swap": "Heutige Dosis tauschen",
+    "take": "Ich habe sie genommen",
+    "times": "Zeiten",
+    "times_hint": "Zeiten als HH:MM, mit Komma getrennt: 09:00, 21:00",
+    "today": "Heute: {dose} {unit}",
+    "unit": "Einheit",
+    "unmark": "Rückgängig"
+  },
+  "sched": {
+    "daily": "Jeden Tag",
+    "every": "Alle N Tage",
+    "weekdays": "Wochentage"
+  },
+  "sched_text": {
+    "every": "Alle {n} Tage"
+  },
+  "days": {
+    "1": "Mo",
+    "2": "Di",
+    "3": "Mi",
+    "4": "Do",
+    "5": "Fr",
+    "6": "Sa",
+    "7": "So"
+  },
+  "settings": {
+    "enabled": "Erinnerungen",
+    "every": "Wiederholen alle (Min.)",
+    "hint": "Eine Erinnerung kommt zur Einnahmezeit und wiederholt sich, bis sie markiert ist. Intervall 5-240 Min.",
+    "invalid": "Das Intervall muss 5-240 Minuten betragen.",
+    "save": "Speichern"
+  },
+  "tooltip": {
+    "empty": "Keine Tabletten",
+    "ok": "Nichts überfällig",
+    "overdue": "Überfällig: {n}"
+  }
+}

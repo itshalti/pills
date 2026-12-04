@@ -1,0 +1,68 @@
+{
+  "title": "Tabletki",
+  "notifications": {
+    "remind": "Czas zażyć: {list}",
+    "save_failed": "Nie udało się zapisać tabletek: {err}"
+  },
+  "panel": {
+    "alternate": "Inna dawka co drugi dzień",
+    "all_taken": "Wszystko dziś wzięte",
+    "cancel": "Anuluj",
+    "create": "Utwórz",
+    "default_unit": "mg",
+    "delete_confirm": "Usuń {name}",
+    "dose": "Dawka",
+    "dose_a": "Dawka A",
+    "dose_b": "Dawka B",
+    "doses_alt": "Naprzemiennie: {a} / {b} {unit}",
+    "edit": "Edytuj",
+    "edit_pill": "Edytuj tabletkę",
+    "empty": "Brak tabletek.",
+    "every_n": "Co N dni",
+    "fill_all": "Sprawdź nazwę, dawkę, godziny (GG:MM) i harmonogram.",
+    "mark": "Oznacz jako wzięte",
+    "name": "Nazwa",
+    "new_pill": "Nowa tabletka",
+    "not_today": "Nie dziś",
+    "remove": "Usuń",
+    "save": "Zapisz",
+    "schedule": "Harmonogram",
+    "settings": "Ustawienia przypomnień",
+    "swap": "Zamień dzisiejszą dawkę",
+    "take": "Wziąłem",
+    "times": "Godziny",
+    "times_hint": "Godziny w formacie GG:MM, oddzielone przecinkami: 09:00, 21:00",
+    "today": "Dziś: {dose} {unit}",
+    "unit": "Jednostka",
+    "unmark": "Cofnij"
+  },
+  "sched": {
+    "daily": "Codziennie",
+    "every": "Co N dni",
+    "weekdays": "Dni tygodnia"
+  },
+  "sched_text": {
+    "every": "Co {n} dni"
+  },
+  "days": {
+    "1": "Pn",
+    "2": "Wt",
+    "3": "Śr",
+    "4": "Cz",
+    "5": "Pt",
+    "6": "So",
+    "7": "Nd"
+  },
+  "settings": {
+    "enabled": "Przypomnienia",
+    "every": "Powtarzaj co (min)",
+    "hint": "Przypomnienie przychodzi o porze zażycia i powtarza się, dopóki go nie oznaczysz. Odstęp 5-240 min.",
+    "invalid": "Odstęp musi wynosić 5-240 minut.",
+    "save": "Zapisz"
+  },
+  "tooltip": {
+    "empty": "Brak tabletek",
+    "ok": "Nic zaległego",
+    "overdue": "Zaległe: {n}"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "title": "Pastile",
+  "notifications": {
+    "remind": "E timpul să iei: {list}",
+    "save_failed": "Pastilele nu au putut fi salvate: {err}"
+  },
+  "panel": {
+    "alternate": "Doză diferită la două zile",
+    "all_taken": "Totul luat azi",
+    "cancel": "Anulează",
+    "create": "Creează",
+    "default_unit": "mg",
+    "delete_confirm": "Șterge {name}",
+    "dose": "Doză",
+    "dose_a": "Doza A",
+    "dose_b": "Doza B",
+    "doses_alt": "Alternativ: {a} / {b} {unit}",
+    "edit": "Editează",
+    "edit_pill": "Editează pastila",
+    "empty": "Încă nu există pastile.",
+    "every_n": "La fiecare N zile",
+    "fill_all": "Verifică numele, doza, orele (HH:MM) și programul.",
+    "mark": "Marchează ca luată",
+    "name": "Nume",
+    "new_pill": "Pastilă nouă",
+    "not_today": "Nu azi",
+    "remove": "Șterge",
+    "save": "Salvează",
+    "schedule": "Program",
+    "settings": "Setări mementouri",
+    "swap": "Schimbă doza de azi",
+    "take": "Le-am luat",
+    "times": "Ore",
+    "times_hint": "Ore în format HH:MM, separate prin virgulă: 09:00, 21:00",
+    "today": "Azi: {dose} {unit}",
+    "unit": "Unitate",
+    "unmark": "Anulează"
+  },
+  "sched": {
+    "daily": "În fiecare zi",
+    "every": "La fiecare N zile",
+    "weekdays": "Zilele săptămânii"
+  },
+  "sched_text": {
+    "every": "La fiecare {n} zile"
+  },
+  "days": {
+    "1": "Lu",
+    "2": "Ma",
+    "3": "Mi",
+    "4": "Jo",
+    "5": "Vi",
+    "6": "Sâ",
+    "7": "Du"
+  },
+  "settings": {
+    "enabled": "Mementouri",
+    "every": "Repetă la fiecare (min)",
+    "hint": "Mementoul vine la ora administrării și se repetă până îl marchezi. Interval 5-240 min.",
+    "invalid": "Intervalul trebuie să fie 5-240 minute.",
+    "save": "Salvează"
+  },
+  "tooltip": {
+    "empty": "Nicio pastilă",
+    "ok": "Nimic întârziat",
+    "overdue": "Întârziate: {n}"
+  }
+}
